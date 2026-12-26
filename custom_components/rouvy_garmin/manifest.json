@@ -1,0 +1,18 @@
+{
+  "domain": "rouvy_garmin",
+  "name": "Rouvy zu Garmin",
+  "codeowners": [
+    "@Timmes123"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "garmin_connect"
+  ],
+  "documentation": "https://github.com/Timmes123/ha-rouvy-garmin",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/Timmes123/ha-rouvy-garmin/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.0"
+}

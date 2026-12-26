@@ -1,0 +1,32 @@
+{
+  "config": {
+    "abort": {
+      "garmin_missing": "Set up the Garmin Connect integration first.",
+      "single_instance_allowed": "Already configured."
+    },
+    "step": {
+      "user": {
+        "description": "New Rouvy rides in Garmin Connect are converted automatically. The existing Garmin login is reused."
+      }
+    }
+  },
+  "entity": {
+    "switch": {
+      "auto": {
+        "name": "Convert automatically"
+      }
+    },
+    "sensor": {
+      "status": {
+        "name": "Status",
+        "state": {
+          "off": "Off",
+          "waiting": "Waiting for a ride",
+          "running": "Running",
+          "done": "Converted",
+          "error": "Error"
+        }
+      }
+    }
+  }
+}

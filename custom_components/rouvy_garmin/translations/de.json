@@ -1,0 +1,32 @@
+{
+  "config": {
+    "abort": {
+      "garmin_missing": "Richte zuerst die Integration Garmin Connect ein.",
+      "single_instance_allowed": "Rouvy zu Garmin ist schon eingerichtet."
+    },
+    "step": {
+      "user": {
+        "description": "Neue Rouvy-Fahrten werden in Garmin Connect automatisch umgewandelt. Der vorhandene Garmin-Login wird mitbenutzt."
+      }
+    }
+  },
+  "entity": {
+    "switch": {
+      "auto": {
+        "name": "Automatisch umwandeln"
+      }
+    },
+    "sensor": {
+      "status": {
+        "name": "Status",
+        "state": {
+          "off": "Ausgeschaltet",
+          "waiting": "Wartet auf Fahrt",
+          "running": "Läuft",
+          "done": "Umgewandelt",
+          "error": "Fehler"
+        }
+      }
+    }
+  }
+}
